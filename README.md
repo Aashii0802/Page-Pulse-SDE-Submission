@@ -15,3 +15,6 @@ A simple website audit tool built for Digital Heroes.
 ---
 Built for Digital Heroes Training Task  
 https://digitalheroesco.com
+---
+Built for Digital Heroes Training Task  
+https://digitalheroesco.com
